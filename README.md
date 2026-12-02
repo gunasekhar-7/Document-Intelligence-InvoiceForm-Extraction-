@@ -278,5 +278,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 📞 Support
 
-- Issues: [GitHub Issues](https://github.com/yourusername/document-intelligence/issues)
-- Discussions: [GitHub Discussions](https://github.com/yourusername/document-intelligence/discussions)"# Document-Intelligence-InvoiceForm-Extraction-" 
+- Issues: [GitHub Issues](https://github.com/gunasekhar-7/Document-Intelligence-InvoiceForm-Extraction-)
+
+- Discussions: [GitHub Discussions](https://github.com/gunasekhar-7/Document-Intelligence-InvoiceForm-Extraction-) 

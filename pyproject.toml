@@ -85,9 +85,9 @@ cpu = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/document-intelligence"
-Repository = "https://github.com/yourusername/document-intelligence"
-Issues = "https://github.com/yourusername/document-intelligence/issues"
+Homepage = "https://github.com/gunasekhar-7/Document-Intelligence-InvoiceForm-Extraction-"
+Repository = "https://github.com/gunasekhar-7/Document-Intelligence-InvoiceForm-Extraction-"
+Issues = "https://github.com/gunasekhar-7/Document-Intelligence-InvoiceForm-Extraction-"
 
 [tool.setuptools.packages.find]
 where = ["src"]
